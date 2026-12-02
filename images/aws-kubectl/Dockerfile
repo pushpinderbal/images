@@ -1,5 +1,5 @@
-FROM amazon/aws-cli:latest@sha256:4e569d37c0b93893f660946f9b00a442b1172b1c4ba86338a3a1af3937ed62b5 AS aws
-FROM bitnami/kubectl:latest@sha256:a34afebf8bf3b99cac63c1ff5d449b0cc66ce636c7451b95a00e91d3bab1330d AS kube
+FROM amazon/aws-cli:latest@sha256:2de590534d04800079d89d571cd7721f7e4b17112e8775e4f7f1fc68609de6cc AS aws
+FROM bitnami/kubectl:latest@sha256:2e3118eead7cc4090a4a682f39b6532e8788955b3560e24694255d5bf6760e07 AS kube
 
 FROM aws
 COPY --from=kube /opt/bitnami/kubectl/bin/kubectl /usr/local/bin/kubectl
